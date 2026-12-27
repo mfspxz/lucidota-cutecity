@@ -1,0 +1,18 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 200 OK
+Date: Wed, 25 Nov 2026 22:33:28 GMT
+Content-Type: text/html; charset=utf-8
+alt-svc: h3=":443"; ma=86400
+CF-RAY: a6041d7fa8527afe-DEN
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Vary: RSC, Accept, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch, Next-Url, X-Vinext-Interception-Context, X-Vinext-Mounted-Slots, X-Vinext-Rsc-Render-Mode
+content-security-policy: frame-ancestors 'none'
+permissions-policy: geolocation=(), camera=(), microphone=()
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=YbJlfjmxOt9qpgcNkB5NdRwSPNT0mvxijQqndQVFoMTQOVHpbShqNayeolaQtvZ3KNxvSLWKkr2URIubYoqPdWjnopbTbDZ%2BZQvHWO%2BB1oTAiwQw3V%2BpqL0w%2BeTN%2FH%2BgQwWfgfT93wGcfOX%2BJOeVR8XjMty3Kd2JQm1VuA%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+Transfer-Encoding: chunked
+

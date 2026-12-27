@@ -1,0 +1,122 @@
+{
+ "snapshot": "SSX-014 live snapshot of https://saltspringslasher.cutecity.cc",
+ "root_captured_utc": "2026-11-25T22:33:26Z",
+ "reference_count_from_root": 9,
+ "manifest_count": 10,
+ "misses": [],
+ "responses": [
+  {
+   "url": "https://saltspringslasher.cutecity.cc/",
+   "status": 200,
+   "content_type": "text/html; charset=utf-8",
+   "bytes": 23232,
+   "sha256": "254ee059a25cb077a91932133874f9df9aa372f350fd43e1746c842282d0fa79",
+   "captured_utc": "2026-11-25T22:33:26Z",
+   "file": "root.html"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/framework-DjPHiq1u.js",
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 189761,
+   "sha256": "e1c95fc407283714d3fc4e9666d2fac09df84f3b4d479fcabdf8c4e3e53fa985",
+   "captured_utc": "2026-11-25T22:33:43Z",
+   "file": "assets/framework-DjPHiq1u.js"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/index-BzPwhjLU.css",
+   "status": 200,
+   "content_type": "text/css",
+   "bytes": 47068,
+   "sha256": "30fe23090b455684c361f92ae22d86373a946d804f742f54b8383de27aa428a5",
+   "captured_utc": "2026-11-25T22:33:44Z",
+   "file": "assets/index-BzPwhjLU.css"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/index-ClazOm6I.js",
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 80725,
+   "sha256": "8159a4e86e41d4330b84036fea891531b812eab059d709a9cd52d250afda03ac",
+   "captured_utc": "2026-11-25T22:33:46Z",
+   "file": "assets/index-ClazOm6I.js"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/layout-segment-context-DcZgWomg.js",
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 283,
+   "sha256": "aa256368d7c8c37b48ed08409918d8f932344faced60fd2c8e9fdd25af743209",
+   "captured_utc": "2026-11-25T22:33:47Z",
+   "file": "assets/layout-segment-context-DcZgWomg.js"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/page-CUnq0Qgx.js",
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 25624,
+   "sha256": "2c2a9ed564b3ddfd82f3a5b90555d9f6ff268e59ded60315551c27f9c70bfe27",
+   "captured_utc": "2026-11-25T22:33:48Z",
+   "file": "assets/page-CUnq0Qgx.js"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/rolldown-runtime-S-ySWqyJ.js",
+   "status": 200,
+   "content_type": "text/javascript",
+   "bytes": 694,
+   "sha256": "5db5ba82eef00d1dee7e86e663098c9427d01183a88d357437daff295aec3e75",
+   "captured_utc": "2026-11-25T22:33:49Z",
+   "file": "assets/rolldown-runtime-S-ySWqyJ.js"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-15-poster.jpg",
+   "status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 153666,
+   "sha256": "c4de2c40737f3142bf503554d35bccbcb0d9b41494c148bbf227bf297afadffe",
+   "captured_utc": "2026-11-25T22:33:50Z",
+   "file": "assets/slasher-15-poster.jpg"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-bass-1600.jpg",
+   "status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 89682,
+   "sha256": "e6aab255a9ab32668d463e21bdcfacfd9caeba3db6630ed67f1cbd5b04985c36",
+   "captured_utc": "2026-11-25T22:33:51Z",
+   "file": "assets/slasher-bass-1600.jpg"
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-sheep-inverted.jpg",
+   "status": 200,
+   "content_type": "image/jpeg",
+   "bytes": 485418,
+   "sha256": "b12da2b9db00ce1301d807b6e32f49e11f9e883208a4c12cd2ca1b8814f7dbad",
+   "captured_utc": "2026-11-25T22:33:52Z",
+   "file": "assets/slasher-sheep-inverted.jpg"
+  }
+ ],
+ "non_asset_references_in_root": {
+  "fragments": [
+   "#bass",
+   "#bring",
+   "#ferries",
+   "#map",
+   "#now",
+   "#top",
+   "#wall"
+  ],
+  "external": [
+   "https://www.bcferries.com/current-conditions/FUL-SWB",
+   "https://www.bcferries.com/current-conditions/PLH-TSA",
+   "https://www.bcferries.com/current-conditions/VES-CFT",
+   "https://www.bcferries.com/routes-fares/schedules",
+   "https://www.facebook.com/slashersaltspring",
+   "https://www.instagram.com/saltspringslasher/",
+   "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/fishing/fishing-regulations",
+   "https://www2.gov.bc.ca/gov/content/sports-culture/recreation/fishing-hunting/fishing/recreational-freshwater-fishing-licence",
+   "mailto:saltspringslasher@gmail.com"
+  ],
+  "note": "fragments are in-page anchors; external/mailto links are outbound references, not site assets; CSS url() references are data: URIs only (embedded, captured with the CSS body)"
+ }
+}

@@ -25,7 +25,7 @@ def probe(path, timeout=20):
         return {"ok": False, "status": 0, "ms": int((time.time()-t0)*1000), "error": str(e)[:200]}
 
 def ledger(summary, detail, verdict):
-    os.system("python3 ~/ledger/ledger.py %s >/dev/null 2>&1" % json.dumps(json.dumps({
+    os.system("~/workspace/ledger-rs/target/release/ledger %s >/dev/null 2>&1" % json.dumps(json.dumps({
         "actor": "subagent:cutecity-builder", "device": "vm", "chat": "cron:uptime",
         "type": "observation", "summary": "uptime: " + summary, "detail": detail,
         "verdict": verdict, "refs": []})))

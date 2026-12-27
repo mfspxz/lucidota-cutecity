@@ -32,7 +32,7 @@ def load_manifest(area):
 
 def ledger(summary, detail=""):
     os.system(
-        "python3 ~/ledger/ledger.py %s >/dev/null 2>&1" % json.dumps(json.dumps({
+        "~/workspace/ledger-rs/target/release/ledger %s >/dev/null 2>&1" % json.dumps(json.dumps({
             "actor": "subagent:cutecity-builder", "device": "vm", "chat": "direct",
             "type": "action", "summary": "voice-pass: " + summary, "detail": detail,
             "verdict": None, "refs": []}))
