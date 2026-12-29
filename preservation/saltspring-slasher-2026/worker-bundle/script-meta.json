@@ -1,0 +1,41 @@
+[
+ {
+  "created_on": "2026-08-19T02:31:49.55705Z",
+  "modified_on": "2026-08-19T02:36:14.916664Z",
+  "id": "saltspring-slasher-2026",
+  "tag": "82d94856ee084daf832807cbebaaf14c",
+  "tags": [],
+  "deployment_id": "",
+  "tail_consumers": null,
+  "logpush": false,
+  "observability": {
+   "enabled": true,
+   "head_sampling_rate": 1,
+   "redact_query_string": false,
+   "logs": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "persist": true,
+    "invocation_logs": true
+   },
+   "traces": {
+    "enabled": false,
+    "persist": true,
+    "head_sampling_rate": 1
+   }
+  },
+  "has_assets": true,
+  "has_modules": true,
+  "etag": "8c0230e2145fdd3a3054b3887e9c11ee47323c897f2c6877b21d3a1b083aa767",
+  "handlers": [
+   "fetch"
+  ],
+  "last_deployed_from": "wrangler",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": [
+   "nodejs_compat"
+  ],
+  "usage_model": "standard",
+  "routes": null
+ }
+]

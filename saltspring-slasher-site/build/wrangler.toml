@@ -1,0 +1,21 @@
+# Wrangler configuration for the REBUILT Salt Spring Slasher site only.
+# The deployed Worker (saltspring-slasher-2026) was NOT created from this
+# file — its source was never recovered (SSX-023). This config exists so the
+# Theme F rebuild deploys staging-first per the SSX-108 runbook
+# (build/DEPLOY-RUNBOOK.md). Executing a deploy is a separate gated item.
+name = "saltspring-slasher-2026"
+compatibility_date = "2026-05-15"
+workers_dev = true
+
+# Step 2 of the runbook: wrangler deploy --env staging
+[env.staging]
+name = "saltspring-slasher-2026-staging"
+workers_dev = true
+
+# Step 3 of the runbook (separate gate): wrangler deploy --env production
+# Production serves the custom domain saltspringslasher.cutecity.cc, already
+# bound to the deployed Worker on the cutecity.cc zone; no DNS change is
+# part of the runbook.
+[env.production]
+name = "saltspring-slasher-2026"
+workers_dev = false

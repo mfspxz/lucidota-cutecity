@@ -1,0 +1,86 @@
+{
+ "compared": 10,
+ "mismatches": 0,
+ "rows": [
+  {
+   "url": "https://saltspringslasher.cutecity.cc/",
+   "snapshot_sha256": "254ee059a25cb077a91932133874f9df9aa372f350fd43e1746c842282d0fa79",
+   "recapture_sha256": "254ee059a25cb077a91932133874f9df9aa372f350fd43e1746c842282d0fa79",
+   "snapshot_bytes": 23232,
+   "recapture_bytes": 23232,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/framework-DjPHiq1u.js",
+   "snapshot_sha256": "e1c95fc407283714d3fc4e9666d2fac09df84f3b4d479fcabdf8c4e3e53fa985",
+   "recapture_sha256": "e1c95fc407283714d3fc4e9666d2fac09df84f3b4d479fcabdf8c4e3e53fa985",
+   "snapshot_bytes": 189761,
+   "recapture_bytes": 189761,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/index-BzPwhjLU.css",
+   "snapshot_sha256": "30fe23090b455684c361f92ae22d86373a946d804f742f54b8383de27aa428a5",
+   "recapture_sha256": "30fe23090b455684c361f92ae22d86373a946d804f742f54b8383de27aa428a5",
+   "snapshot_bytes": 47068,
+   "recapture_bytes": 47068,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/index-ClazOm6I.js",
+   "snapshot_sha256": "8159a4e86e41d4330b84036fea891531b812eab059d709a9cd52d250afda03ac",
+   "recapture_sha256": "8159a4e86e41d4330b84036fea891531b812eab059d709a9cd52d250afda03ac",
+   "snapshot_bytes": 80725,
+   "recapture_bytes": 80725,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/layout-segment-context-DcZgWomg.js",
+   "snapshot_sha256": "aa256368d7c8c37b48ed08409918d8f932344faced60fd2c8e9fdd25af743209",
+   "recapture_sha256": "aa256368d7c8c37b48ed08409918d8f932344faced60fd2c8e9fdd25af743209",
+   "snapshot_bytes": 283,
+   "recapture_bytes": 283,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/page-CUnq0Qgx.js",
+   "snapshot_sha256": "2c2a9ed564b3ddfd82f3a5b90555d9f6ff268e59ded60315551c27f9c70bfe27",
+   "recapture_sha256": "2c2a9ed564b3ddfd82f3a5b90555d9f6ff268e59ded60315551c27f9c70bfe27",
+   "snapshot_bytes": 25624,
+   "recapture_bytes": 25624,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/rolldown-runtime-S-ySWqyJ.js",
+   "snapshot_sha256": "5db5ba82eef00d1dee7e86e663098c9427d01183a88d357437daff295aec3e75",
+   "recapture_sha256": "5db5ba82eef00d1dee7e86e663098c9427d01183a88d357437daff295aec3e75",
+   "snapshot_bytes": 694,
+   "recapture_bytes": 694,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-15-poster.jpg",
+   "snapshot_sha256": "c4de2c40737f3142bf503554d35bccbcb0d9b41494c148bbf227bf297afadffe",
+   "recapture_sha256": "c4de2c40737f3142bf503554d35bccbcb0d9b41494c148bbf227bf297afadffe",
+   "snapshot_bytes": 153666,
+   "recapture_bytes": 153666,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-bass-1600.jpg",
+   "snapshot_sha256": "e6aab255a9ab32668d463e21bdcfacfd9caeba3db6630ed67f1cbd5b04985c36",
+   "recapture_sha256": "e6aab255a9ab32668d463e21bdcfacfd9caeba3db6630ed67f1cbd5b04985c36",
+   "snapshot_bytes": 89682,
+   "recapture_bytes": 89682,
+   "match": true
+  },
+  {
+   "url": "https://saltspringslasher.cutecity.cc/assets/slasher-sheep-inverted.jpg",
+   "snapshot_sha256": "b12da2b9db00ce1301d807b6e32f49e11f9e883208a4c12cd2ca1b8814f7dbad",
+   "recapture_sha256": "b12da2b9db00ce1301d807b6e32f49e11f9e883208a4c12cd2ca1b8814f7dbad",
+   "snapshot_bytes": 485418,
+   "recapture_bytes": 485418,
+   "match": true
+  }
+ ]
+}
